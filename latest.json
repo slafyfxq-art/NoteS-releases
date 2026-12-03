@@ -1,0 +1,8 @@
+{
+  "versionName": "0.15.5",
+  "versionCode": 143,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-143/NoteS-0.15.5-143.apk",
+  "size": 74886354,
+  "sha256": "91dd10f43094fa5827d8d6e71869d8d5e5ffde3e90d9ec2904bfd66799c62323",
+  "notes": "Aktualizacje przychodzą teraz same, bez ręcznego wrzucania na GitHub. Zawiera też poprawkę czarnego ekranu przy wejściu w tablicę."
+}
