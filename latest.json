@@ -1,8 +1,8 @@
 {
-  "versionName": "0.15.5",
-  "versionCode": 143,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-143/NoteS-0.15.5-143.apk",
-  "size": 74886354,
-  "sha256": "91dd10f43094fa5827d8d6e71869d8d5e5ffde3e90d9ec2904bfd66799c62323",
-  "notes": "Aktualizacje przychodzą teraz same, bez ręcznego wrzucania na GitHub. Zawiera też poprawkę czarnego ekranu przy wejściu w tablicę."
+  "versionName": "0.15.6",
+  "versionCode": 144,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-144/NoteS-0.15.6-144.apk",
+  "size": 74894934,
+  "sha256": "b2dea34f9de100c95295fe70f829c51a73e77c13a3ce349a76977a6ab01399a6",
+  "notes": "Poprawka: aplikacja nie wywala się przy wejściu. Gdy kiedyś się wyłączy, następny start otwiera bibliotekę i pokazuje, co się stało."
 }
