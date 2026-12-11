@@ -1,8 +1,8 @@
 {
-  "versionName": "0.15.6",
-  "versionCode": 144,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-144/NoteS-0.15.6-144.apk",
-  "size": 74894934,
-  "sha256": "b2dea34f9de100c95295fe70f829c51a73e77c13a3ce349a76977a6ab01399a6",
-  "notes": "Poprawka: aplikacja nie wywala się przy wejściu. Gdy kiedyś się wyłączy, następny start otwiera bibliotekę i pokazuje, co się stało."
+  "versionName": "0.15.7",
+  "versionCode": 145,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-145/NoteS-0.15.7-145.apk",
+  "size": 74907490,
+  "sha256": "6f25cfd5f390d55c6136d93c8a53a41a87ea165955df51bc77d550959e679ce8",
+  "notes": "Druga ręka przesuwa i przybliża tablicę, gdy rysik jest przy ekranie, także w trakcie pisania. Dłoń piszącej ręki jest dalej pomijana."
 }
