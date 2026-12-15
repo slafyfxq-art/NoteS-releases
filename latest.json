@@ -1,8 +1,8 @@
 {
-  "versionName": "0.15.7",
-  "versionCode": 145,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-145/NoteS-0.15.7-145.apk",
-  "size": 74907490,
-  "sha256": "6f25cfd5f390d55c6136d93c8a53a41a87ea165955df51bc77d550959e679ce8",
-  "notes": "Druga ręka przesuwa i przybliża tablicę, gdy rysik jest przy ekranie, także w trakcie pisania. Dłoń piszącej ręki jest dalej pomijana."
+  "versionName": "0.15.8",
+  "versionCode": 146,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-146/NoteS-0.15.8-146.apk",
+  "size": 74907186,
+  "sha256": "9ee4fe8466122645995705fd6f442580b58523741228201d33ab85fb41269337",
+  "notes": "Kopia zapasowa nie zapisuje już roboczych plików img….tmp, a te, które już są w folderze kopii, usuwa przy następnym wyjściu z aplikacji."
 }
