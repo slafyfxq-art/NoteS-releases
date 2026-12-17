@@ -1,8 +1,8 @@
 {
-  "versionName": "0.15.8",
-  "versionCode": 146,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-146/NoteS-0.15.8-146.apk",
-  "size": 74907186,
-  "sha256": "9ee4fe8466122645995705fd6f442580b58523741228201d33ab85fb41269337",
-  "notes": "Kopia zapasowa nie zapisuje juÅ¼ roboczych plikÃ³w imgâ€¦.tmp, a te, ktÃ³re juÅ¼ sÄ… w folderze kopii, usuwa przy nastÄ™pnym wyjÅ›ciu z aplikacji."
+  "versionName": "0.16.0",
+  "versionCode": 147,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-147/NoteS-0.16.0-147.apk",
+  "size": 74117956,
+  "sha256": "37ffad93c1d60c79898332bec8c985631b59d62b267d7f68d092bcf9b4209f18",
+  "notes": "Nowy wygl¹d: nowy ekran g³ówny, pasek w dwóch rzêdach, okna narzêdzi, kalkulator i karta wzorów. Udostêpnianie notatek: kod z 6 cyfr i wspólne pisanie na ¿ywo. Nauczyciel AI jest na razie wy³¹czony."
 }
