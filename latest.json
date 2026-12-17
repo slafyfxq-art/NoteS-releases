@@ -1,8 +1,9 @@
 {
-  "versionName": "0.16.2",
-  "versionCode": 149,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-149/NoteS-0.16.2-149.apk",
-  "size": 74103683,
-  "sha256": "c107a4a158fb289e9df499bb5d3b784800dcace5cf160462a4aca64a4e1eddc3",
-  "notes": "Pisanie palcem (Ustawienia aplikacji) i ten sam kolor okładki wspólnej notatki u wszystkich."
+  "versionName": "0.17.0",
+  "versionCode": 150,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-150/NoteS-0.17.0-150.apk",
+  "size": 74208483,
+  "sha256": "794da9ae56d7a2224fb4279bba7d6c1820421dc8652007c1e2015fcf23c5618e",
+  "notes": "Udostępnianie: czas dostępu, usuwanie osób, Zakończ udostępnianie, kto może wstawiać zdjęcia i PDF-y. Kopia notatek na serwerze (Ustawienia → O aplikacji → Kopia zapasowa). Aktualizacje z podpisem.",
+  "signature": "MEUCIQC8+sYwNbaSFfuMGsUhh3DVvW/QP8Xldaf5eC0MssBstQIgC2svzch60XDaZRELqAmsP5UGhkiVaOksMlg8pUuanEQ="
 }
