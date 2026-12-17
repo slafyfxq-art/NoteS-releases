@@ -1,8 +1,8 @@
 {
-  "versionName": "0.16.0",
-  "versionCode": 147,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-147/NoteS-0.16.0-147.apk",
-  "size": 74117956,
-  "sha256": "37ffad93c1d60c79898332bec8c985631b59d62b267d7f68d092bcf9b4209f18",
-  "notes": "Nowy wygląd: nowy ekran główny, pasek w dwóch rzędach, okna narzędzi, kalkulator i karta wzorów. Udostępnianie notatek: kod z 6 cyfr i wspólne pisanie na żywo. Nauczyciel AI jest na razie wyłączony."
+  "versionName": "0.16.1",
+  "versionCode": 148,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-148/NoteS-0.16.1-148.apk",
+  "size": 74096803,
+  "sha256": "df3c8b3082a025a253d6b80bf3e8d4705da6bbc93e2cba2ea78944d0798f1acb",
+  "notes": "Nowa ikona aplikacji: zeszyt z długopisem."
 }
