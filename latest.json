@@ -1,9 +1,9 @@
 {
-  "versionName": "0.17.0",
-  "versionCode": 150,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-150/NoteS-0.17.0-150.apk",
-  "size": 74208483,
-  "sha256": "794da9ae56d7a2224fb4279bba7d6c1820421dc8652007c1e2015fcf23c5618e",
-  "notes": "Udostępnianie: czas dostępu, usuwanie osób, Zakończ udostępnianie, kto może wstawiać zdjęcia i PDF-y. Kopia notatek na serwerze (Ustawienia → O aplikacji → Kopia zapasowa). Aktualizacje z podpisem.",
-  "signature": "MEUCIQC8+sYwNbaSFfuMGsUhh3DVvW/QP8Xldaf5eC0MssBstQIgC2svzch60XDaZRELqAmsP5UGhkiVaOksMlg8pUuanEQ="
+  "versionName": "0.17.1",
+  "versionCode": 151,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-151/NoteS-0.17.1-151.apk",
+  "size": 74207271,
+  "sha256": "35617e11b18a5d34fed375e45da0d61482674c68d33e4cf1eef450008ff5c0e6",
+  "notes": "Kopia zapasowa do wybranego folderu robi się teraz na żądanie i przed aktualizacją, a nie przy każdym wyjściu z aplikacji. Pliki NoteS nie zaśmiecają już „Ostatnich plików” na urządzeniu.",
+  "signature": "MEQCIGNTXyKRo1THba4CS4DITanFRlgkgoh63CR1wk9PnxQAAiA1O/XlCQgdu7Blrh1NF26CgM0yYXYP1CV1BeZsz61jYw=="
 }
