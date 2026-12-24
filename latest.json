@@ -1,9 +1,9 @@
 {
-  "versionName": "0.18.0",
-  "versionCode": 152,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-152/NoteS-0.18.0-152.apk",
-  "size": 74919035,
-  "sha256": "068a3ce934cf38c0cba5c40e8219cc1434592e79149f1bf9c206d24268d3f55b",
-  "notes": "Co nowego:\n• Prawdziwszy ołówek, kreda, pędzel i żelopis. Pióra nie zacinają się w długiej kresce.\n• Warstwy: ukryj, zablokuj i ułóż części notatki.\n• Karty i podział ekranu: dwie notatki obok siebie.\n• Gumka, która rośnie, gdy mocno trzesz. Zamaż pismo, a zniknie.\n• PDF: odnośniki, numery stron i eksport wybranych stron.\n• Nowe Ustawienia i Pomoc.\n• Pewniejszy zapis: kreski i notatki nie giną.",
-  "signature": "MEUCIQCWS79cIrS1QhBXTXwNtXYbBIolvWVP8MKrDsOI4UxkbAIgHb4+RCA73V6fYAug9DsDbYiTooP896cfAr2/F2X2l+M="
+  "versionName": "0.17.1",
+  "versionCode": 151,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-151/NoteS-0.17.1-151.apk",
+  "size": 74207271,
+  "sha256": "35617e11b18a5d34fed375e45da0d61482674c68d33e4cf1eef450008ff5c0e6",
+  "notes": "Kopia zapasowa do wybranego folderu robi się teraz na żądanie i przed aktualizacją, a nie przy każdym wyjściu z aplikacji. Pliki NoteS nie zaśmiecają już „Ostatnich plików” na urządzeniu.",
+  "signature": "MEQCIGNTXyKRo1THba4CS4DITanFRlgkgoh63CR1wk9PnxQAAiA1O/XlCQgdu7Blrh1NF26CgM0yYXYP1CV1BeZsz61jYw=="
 }
