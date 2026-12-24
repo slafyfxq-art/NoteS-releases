@@ -1,9 +1,54 @@
 {
-  "versionName": "0.17.1",
-  "versionCode": 151,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-151/NoteS-0.17.1-151.apk",
-  "size": 74207271,
-  "sha256": "35617e11b18a5d34fed375e45da0d61482674c68d33e4cf1eef450008ff5c0e6",
-  "notes": "Kopia zapasowa do wybranego folderu robi się teraz na żądanie i przed aktualizacją, a nie przy każdym wyjściu z aplikacji. Pliki NoteS nie zaśmiecają już „Ostatnich plików” na urządzeniu.",
-  "signature": "MEQCIGNTXyKRo1THba4CS4DITanFRlgkgoh63CR1wk9PnxQAAiA1O/XlCQgdu7Blrh1NF26CgM0yYXYP1CV1BeZsz61jYw=="
+  "versionName": "0.2",
+  "versionCode": 153,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-153/NoteS-0.2-153.apk",
+  "size": 81609814,
+  "sha256": "7dfa4fd461d9e38bfad121b77a75df8e3582807b65bbe070bb1782cd576b7732",
+  "notes": "Największa aktualizacja NoteS: nowy wygląd, wspólne pisanie w jednej notatce, nowe pióra, warstwy, karty i dwie notatki obok siebie, szybsza gumka, zamazywanie i pewniejsza kopia zapasowa. Twoje notatki zostają bez zmian.",
+  "signature": "MEYCIQCQCizm1Prpp3FIPef875QEvAKLmRpsaKEfZIJ8BUr06gIhAIAyoki9jfx3W/G9jcN/pPHLbE/BOwwOY+DIEf6hsZBB",
+  "news": {
+    "id": "0.2",
+    "clips": [
+      {
+        "title": "Zupełnie nowy wygląd",
+        "still": 500,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-153/wyglad.mp4"
+      },
+      {
+        "title": "Piszcie razem w jednej notatce",
+        "still": 4000,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-153/razem.mp4"
+      },
+      {
+        "title": "Pióra jak prawdziwe",
+        "still": 4600,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-153/piora.mp4"
+      },
+      {
+        "title": "Warstwy",
+        "still": 900,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-153/warstwy.mp4"
+      },
+      {
+        "title": "Dwie notatki obok siebie",
+        "still": 3600,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-153/karty.mp4"
+      },
+      {
+        "title": "Gumka, która rośnie",
+        "still": 3000,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-153/gumka.mp4"
+      },
+      {
+        "title": "Zamaż, a zniknie",
+        "still": 1600,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-153/zamaz.mp4"
+      },
+      {
+        "title": "Notatki zawsze bezpieczne",
+        "still": 3000,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-153/kopia.mp4"
+      }
+    ]
+  }
 }
