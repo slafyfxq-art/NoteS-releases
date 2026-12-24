@@ -1,53 +1,38 @@
 {
-  "versionName": "0.2.157",
-  "versionCode": 157,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-157/NoteS-0.2.157-157.apk",
-  "size": 92337130,
-  "sha256": "b8c1af6372f7b343e0960525081bd3584804585d6aaa6a2b03fdab3ca69de9f7",
-  "notes": "Nowość: zamień swoje pismo na tekst i szukaj w nim słów. Pisz też z klawiatury. Nowy rodzaj notatki: „Dokument”. Dodaj notatki z Samsung Notes przez „Udostępnij”. Do tego pióro neonowe, nowe Ustawienia, kosz w kopii zapasowej i dużo szybsze otwieranie dużych notatek. Ważne: jeśli piszecie razem, zaktualizujcie oba tablety.",
-  "signature": "MEUCIDxbTeiZcY2bVf8FxCbX2subSEo2YsknNWUKNV1brSaXAiEA70EssUif+NtgpUAyRfj9rYwV20sqPenHaiy2NJyrF5k=",
+  "versionName": "0.2.158",
+  "versionCode": 158,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/NoteS-0.2.158-158.apk",
+  "size": 70147177,
+  "sha256": "e23a151e2cfe79824109a33e051e2b180cba16cc6c017ab7e23dabb5d6f60a4e",
+  "notes": "Jeden wygląd w całej aplikacji: stary ekran notatek zniknął. Stara notatka (.xnote) otwiera się teraz w nowym wyglądzie, a jej oryginał zostaje w kopii. Wybierz kolor aplikacji w Ustawienia → Wygląd. Do tego prostsze menu, więcej polskich napisów i mniejszy plik do pobrania. Ważne: jeśli piszecie razem, zaktualizujcie oba tablety.",
+  "signature": "MEQCIAs1hFnrDuRnf6ueWKhjyOsCbBf5wx49zY7cl5dJLFrDAiAVBfvtzDLw+yJ2HBAsYHL8vbhcGd0JHgnWY3ceMvx5UQ==",
   "news": {
-    "id": "0.2",
+    "id": "0.2.158",
     "clips": [
       {
-        "title": "Zupełnie nowy wygląd",
-        "still": 500,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-157/wyglad.mp4"
+        "title": "Pismo zamieni się w tekst",
+        "still": 3400,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/pismo.mp4"
       },
       {
-        "title": "Piszcie razem w jednej notatce",
+        "title": "Dokument: popraw słowo rysikiem",
+        "still": 1300,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/dokument.mp4"
+      },
+      {
+        "title": "Pisz też z klawiatury",
+        "still": 5000,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/tekst.mp4"
+      },
+      {
+        "title": "Neonowe pióro",
         "still": 4000,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-157/razem.mp4"
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/neon.mp4"
       },
       {
-        "title": "Pióra jak prawdziwe",
-        "still": 4600,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-157/piora.mp4"
-      },
-      {
-        "title": "Warstwy",
-        "still": 900,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-157/warstwy.mp4"
-      },
-      {
-        "title": "Dwie notatki obok siebie",
-        "still": 3600,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-157/karty.mp4"
-      },
-      {
-        "title": "Gumka, która rośnie",
-        "still": 3000,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-157/gumka.mp4"
-      },
-      {
-        "title": "Zamaż, a zniknie",
-        "still": 1600,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-157/zamaz.mp4"
-      },
-      {
-        "title": "Notatki zawsze bezpieczne",
-        "still": 3000,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-157/kopia.mp4"
+        "title": "Notatki z Samsung Notes",
+        "still": 2600,
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/samsung.mp4"
       }
     ]
   }
