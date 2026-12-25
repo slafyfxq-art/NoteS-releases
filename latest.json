@@ -1,38 +1,38 @@
 {
-  "versionName": "0.2.158",
-  "versionCode": 158,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/NoteS-0.2.158-158.apk",
-  "size": 70147177,
-  "sha256": "e23a151e2cfe79824109a33e051e2b180cba16cc6c017ab7e23dabb5d6f60a4e",
-  "notes": "Jeden wygląd w całej aplikacji: stary ekran notatek zniknął. Stara notatka (.xnote) otwiera się teraz w nowym wyglądzie, a jej oryginał zostaje w kopii. Wybierz kolor aplikacji w Ustawienia → Wygląd. Do tego prostsze menu, więcej polskich napisów i mniejszy plik do pobrania. Ważne: jeśli piszecie razem, zaktualizujcie oba tablety.",
-  "signature": "MEQCIAs1hFnrDuRnf6ueWKhjyOsCbBf5wx49zY7cl5dJLFrDAiAVBfvtzDLw+yJ2HBAsYHL8vbhcGd0JHgnWY3ceMvx5UQ==",
+  "versionName": "0.2.159",
+  "versionCode": 159,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/NoteS-0.2.159-159.apk",
+  "size": 19136649,
+  "sha256": "66bc2b65f38b68b4fff45e8b23df70a7b051f8f29a6ecc610e5ee4a6ec301993",
+  "notes": "Lżejsza i szybsza aplikacja: plik ma 19 MB zamiast 70 MB, a aplikacja i duże notatki otwierają się dużo szybciej. Poprawione błędy: kartka już nie zamarza przy klawiaturze, zdjęcia zrobione pionowo leżą prosto, a eksport dużych PDF trwa chwilę. Czcionek jest teraz sześć, więc starszy tekst może wyglądać trochę inaczej. Ważne: jeśli piszecie razem, zaktualizujcie oba tablety.",
+  "signature": "MEYCIQCnFZ1Yf8nA8qKrMYYxk2+uycRv6A2wia66LX+9g8uwDAIhAPu/17vZsDoHMU1NRxO03OxDsAy1c1+/gop//gOTMozc",
   "news": {
     "id": "0.2.158",
     "clips": [
       {
         "title": "Pismo zamieni się w tekst",
         "still": 3400,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/pismo.mp4"
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/pismo.mp4"
       },
       {
         "title": "Dokument: popraw słowo rysikiem",
         "still": 1300,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/dokument.mp4"
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/dokument.mp4"
       },
       {
         "title": "Pisz też z klawiatury",
         "still": 5000,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/tekst.mp4"
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/tekst.mp4"
       },
       {
         "title": "Neonowe pióro",
         "still": 4000,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/neon.mp4"
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/neon.mp4"
       },
       {
         "title": "Notatki z Samsung Notes",
         "still": 2600,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-158/samsung.mp4"
+        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/samsung.mp4"
       }
     ]
   }
