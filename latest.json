@@ -1,38 +1,71 @@
 {
-  "versionName": "0.2.159",
-  "versionCode": 159,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/NoteS-0.2.159-159.apk",
-  "size": 19136649,
-  "sha256": "66bc2b65f38b68b4fff45e8b23df70a7b051f8f29a6ecc610e5ee4a6ec301993",
-  "notes": "Lżejsza i szybsza aplikacja: plik ma 19 MB zamiast 70 MB, a aplikacja i duże notatki otwierają się dużo szybciej. Poprawione błędy: kartka już nie zamarza przy klawiaturze, zdjęcia zrobione pionowo leżą prosto, a eksport dużych PDF trwa chwilę. Czcionek jest teraz sześć, więc starszy tekst może wyglądać trochę inaczej. Ważne: jeśli piszecie razem, zaktualizujcie oba tablety.",
-  "signature": "MEYCIQCnFZ1Yf8nA8qKrMYYxk2+uycRv6A2wia66LX+9g8uwDAIhAPu/17vZsDoHMU1NRxO03OxDsAy1c1+/gop//gOTMozc",
+  "versionName": "0.2.160",
+  "versionCode": 160,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-160/NoteS-0.2.160-160.apk",
+  "size": 16027966,
+  "sha256": "1cca09b98bf56fc88e182a081ea583aef25033ff63315dfa7c7033d37927b79d",
+  "notes": "Preferencje notatki, koło przy rysiku, palec przesuwa kartkę przy leżącej dłoni, warstwy w mini tablicy, kalkulator naukowy",
+  "signature": "MEYCIQCyg6VouFrAcJ3ypik/I9Ue5dlBJOkzOQ5noXvJxN6eGQIhAMAbphzouG/zFFJ27CZgWGxF6njiw/2JVvrtXuHuXTj6",
   "news": {
-    "id": "0.2.158",
-    "clips": [
+    "id": "0.2.160",
+    "new": [
       {
-        "title": "Pismo zamieni się w tekst",
-        "still": 3400,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/pismo.mp4"
+        "bold": "Koło przy rysiku",
+        "text": "po dwóch kliknięciach: grubość, kolory, mieszanie"
       },
       {
-        "title": "Dokument: popraw słowo rysikiem",
-        "still": 1300,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/dokument.mp4"
+        "bold": "Preferencje notatki",
+        "text": "tło, gesty, narzędzia i udostępnianie w jednym oknie"
       },
       {
-        "title": "Pisz też z klawiatury",
-        "still": 5000,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/tekst.mp4"
+        "bold": "Kółko czasu przy rysiku",
+        "text": "gdy przytrzymujesz, żeby wymazać albo zrobić kształt"
       },
       {
-        "title": "Neonowe pióro",
-        "still": 4000,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/neon.mp4"
+        "bold": "Warstwy",
+        "text": "z podglądem, także w mini tablicy"
       },
       {
-        "title": "Notatki z Samsung Notes",
-        "still": 2600,
-        "url": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-159/samsung.mp4"
+        "bold": "Kalkulator naukowy",
+        "text": "sinus, potęgi, pierwiastki, silnia"
+      },
+      {
+        "bold": "Nowe okno koloru",
+        "text": "z kołem barw"
+      },
+      {
+        "bold": "Mini tablica",
+        "text": "teraz także pod plusem"
+      },
+      {
+        "bold": "Najnowsze zdjęcia",
+        "text": "od razu pod plusem"
+      },
+      {
+        "bold": "Wszystkie narzędzia w jednym pasku",
+        "text": "(Ustawienia, Pisanie)"
+      }
+    ],
+    "fixed": [
+      {
+        "bold": "Palec przesuwa kartkę",
+        "text": "także gdy leży na niej dłoń"
+      },
+      {
+        "bold": "Dwa palce",
+        "text": "płynnie przesuwają i przybliżają naraz"
+      },
+      {
+        "bold": "Dłoń na ekranie",
+        "text": "nie zmienia narzędzia i nie blokuje pisania"
+      },
+      {
+        "bold": "Zamazanie",
+        "text": "usuwa dopiero po przytrzymaniu, czas wybierasz w Preferencjach"
+      },
+      {
+        "bold": "Kłódka i procent",
+        "text": "widoczne tylko przy przesuwaniu"
       }
     ]
   }
