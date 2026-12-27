@@ -1,39 +1,39 @@
 {
-  "versionName": "0.2.161",
-  "versionCode": 161,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-161/NoteS-0.2.161-161.apk",
-  "size": 16139278,
-  "sha256": "d86669c1fce04c94c60f48d49e956532bcd1e91385bf985f408a6fa0563bdd26",
-  "notes": "Konto z kodem zaproszenia, notatki na każdym Twoim tablecie, zaproszenie na lekcję jednym kodem",
-  "signature": "MEUCIEecXmX0kh8vz/Sy5tKd53r+bIPyddQtDJZCc3D42VDLAiEAzz15WIQh7yzyoVwyzHj7cGJ/FdVa6RMQg01Oq6svi8E=",
+  "versionName": "0.2.162",
+  "versionCode": 162,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-162/NoteS-0.2.162-162.apk",
+  "size": 16158830,
+  "sha256": "d63fd7f22b23b0420bd8a3b42f41b541bd12fe5cedfbc8cf0af0ae5e365b6525",
+  "notes": "Ekran konta na start, logowanie e-mailem i wklejanie kodu. Z kontem dowolna liczba kartek i wspólne pisanie.",
+  "signature": "MEQCIBT+BDOLCAFDUvfh6L6+3Fgga68DwUQYqbVhRFacQWVfAiAbftGrPyqgKGe+ocgDcC3cg8dkAZJXCQ3dj4iFcCiFHw==",
   "news": {
-    "id": "0.2.161",
+    "id": "0.2.162",
     "new": [
       {
-        "bold": "Konto",
-        "text": "zakładasz je kodem zaproszenia (Ustawienia, Konto)"
+        "bold": "Ekran konta",
+        "text": "załóż konto albo zaloguj się od razu przy starcie"
       },
       {
-        "bold": "Notatki na koncie",
-        "text": "te same na każdym Twoim tablecie, wysyłają się same"
+        "bold": "Z kontem masz więcej",
+        "text": "wspólne pisanie, notatki na innych urządzeniach i dowolna liczba kartek"
       },
       {
-        "bold": "Tylko na tym tablecie",
-        "text": "dla notatek, które mają zostać u Ciebie"
+        "bold": "Bez konta",
+        "text": "nowe kartki dodasz do 3 w notatce, a starsze notatki zostają całe"
       },
       {
-        "bold": "Zaproszenie na lekcję",
-        "text": "jeden kod: nowa osoba zakłada konto i od razu pisze"
+        "bold": "E-mail",
+        "text": "możesz się nim logować zamiast nazwą"
       },
       {
-        "bold": "Pasek miejsca",
-        "text": "widać, ile miejsca na koncie jest zajęte"
+        "bold": "Wklej",
+        "text": "kod zaproszenia wpisuje się sam ze skopiowanej wiadomości"
       }
     ],
     "fixed": [
       {
-        "bold": "Wspólne notatki",
-        "text": "mają stały adres, więc łączą się pewniej"
+        "bold": "Kopia notatek",
+        "text": "pytanie o folder nie zasłania już otwartej lekcji"
       }
     ]
   }
