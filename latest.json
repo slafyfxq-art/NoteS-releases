@@ -1,71 +1,39 @@
 {
-  "versionName": "0.2.160",
-  "versionCode": 160,
-  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-160/NoteS-0.2.160-160.apk",
-  "size": 16027966,
-  "sha256": "1cca09b98bf56fc88e182a081ea583aef25033ff63315dfa7c7033d37927b79d",
-  "notes": "Preferencje notatki, koło przy rysiku, palec przesuwa kartkę przy leżącej dłoni, warstwy w mini tablicy, kalkulator naukowy",
-  "signature": "MEYCIQCyg6VouFrAcJ3ypik/I9Ue5dlBJOkzOQ5noXvJxN6eGQIhAMAbphzouG/zFFJ27CZgWGxF6njiw/2JVvrtXuHuXTj6",
+  "versionName": "0.2.161",
+  "versionCode": 161,
+  "apk": "https://raw.githubusercontent.com/slafyfxq-art/NoteS-releases/apk-161/NoteS-0.2.161-161.apk",
+  "size": 16139278,
+  "sha256": "d86669c1fce04c94c60f48d49e956532bcd1e91385bf985f408a6fa0563bdd26",
+  "notes": "Konto z kodem zaproszenia, notatki na każdym Twoim tablecie, zaproszenie na lekcję jednym kodem",
+  "signature": "MEUCIEecXmX0kh8vz/Sy5tKd53r+bIPyddQtDJZCc3D42VDLAiEAzz15WIQh7yzyoVwyzHj7cGJ/FdVa6RMQg01Oq6svi8E=",
   "news": {
-    "id": "0.2.160",
+    "id": "0.2.161",
     "new": [
       {
-        "bold": "Koło przy rysiku",
-        "text": "po dwóch kliknięciach: grubość, kolory, mieszanie"
+        "bold": "Konto",
+        "text": "zakładasz je kodem zaproszenia (Ustawienia, Konto)"
       },
       {
-        "bold": "Preferencje notatki",
-        "text": "tło, gesty, narzędzia i udostępnianie w jednym oknie"
+        "bold": "Notatki na koncie",
+        "text": "te same na każdym Twoim tablecie, wysyłają się same"
       },
       {
-        "bold": "Kółko czasu przy rysiku",
-        "text": "gdy przytrzymujesz, żeby wymazać albo zrobić kształt"
+        "bold": "Tylko na tym tablecie",
+        "text": "dla notatek, które mają zostać u Ciebie"
       },
       {
-        "bold": "Warstwy",
-        "text": "z podglądem, także w mini tablicy"
+        "bold": "Zaproszenie na lekcję",
+        "text": "jeden kod: nowa osoba zakłada konto i od razu pisze"
       },
       {
-        "bold": "Kalkulator naukowy",
-        "text": "sinus, potęgi, pierwiastki, silnia"
-      },
-      {
-        "bold": "Nowe okno koloru",
-        "text": "z kołem barw"
-      },
-      {
-        "bold": "Mini tablica",
-        "text": "teraz także pod plusem"
-      },
-      {
-        "bold": "Najnowsze zdjęcia",
-        "text": "od razu pod plusem"
-      },
-      {
-        "bold": "Wszystkie narzędzia w jednym pasku",
-        "text": "(Ustawienia, Pisanie)"
+        "bold": "Pasek miejsca",
+        "text": "widać, ile miejsca na koncie jest zajęte"
       }
     ],
     "fixed": [
       {
-        "bold": "Palec przesuwa kartkę",
-        "text": "także gdy leży na niej dłoń"
-      },
-      {
-        "bold": "Dwa palce",
-        "text": "płynnie przesuwają i przybliżają naraz"
-      },
-      {
-        "bold": "Dłoń na ekranie",
-        "text": "nie zmienia narzędzia i nie blokuje pisania"
-      },
-      {
-        "bold": "Zamazanie",
-        "text": "usuwa dopiero po przytrzymaniu, czas wybierasz w Preferencjach"
-      },
-      {
-        "bold": "Kłódka i procent",
-        "text": "widoczne tylko przy przesuwaniu"
+        "bold": "Wspólne notatki",
+        "text": "mają stały adres, więc łączą się pewniej"
       }
     ]
   }
